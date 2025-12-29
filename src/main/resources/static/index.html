@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна 2 – RSA (клієнт–сервер)</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<h1>Лабораторна робота №2 – RSA (web-інтерфейс)</h1>
+
+<section>
+    <h2>1. Отримання відкритого ключа сервера</h2>
+    <p>Натисни кнопку, щоб отримати (e, n) із сервера.</p>
+
+    <button id="btnLoadServerKey">Отримати відкритий ключ сервера</button>
+
+    <div id="serverKeyInfo" class="small"></div>
+</section>
+
+<hr>
+
+<section>
+    <h2>2. Відправлення зашифрованих даних та отримання відповіді</h2>
+
+    <label for="messageInput">Повідомлення для сервера:</label>
+    <textarea id="messageInput" rows="3">Привіт, сервер!</textarea>
+
+    <button id="btnSendEncrypted">Надіслати зашифровані дані</button>
+
+    <label for="serverResponse">Відповідь сервера:</label>
+    <textarea id="serverResponse" rows="3" readonly></textarea>
+</section>
+
+<script src="/js/rsa.js"></script>
+</body>
+</html>
